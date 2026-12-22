@@ -1,4 +1,9 @@
 /* ============================================================
+   IMPORTS
+   ============================================================ */
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@600&display=swap");
+
+/* ============================================================
    0. POLICES (@font-face)
    ============================================================ */
 
@@ -94,6 +99,10 @@
   /* Typographie */
   --font-main:  "Madefor", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-title: "Madefor Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Polices spécifiques page accueil */
+  --font-home:       "Work Sans", Arial, sans-serif;       /* titres + boutons */
+  --font-home-light: "Avenir", "Avenir Next", Arial, sans-serif; /* paragraphe */
 
   /* Espacements */
   --container-pad: 48px;
@@ -206,30 +215,31 @@ img {
   text-decoration: underline;
 }
 
-/* Page active (aria-current="page") */
 .site-nav a[aria-current="page"] {
   font-weight: 700;
 }
 
 /* ============================================================
-   4. HERO (page accueil)
+   4. HERO (page accueil) — Work Sans + Avenir Light
    ============================================================ */
 .home {
-  padding: 60px var(--container-pad);
+  padding: 82px 0 60px;
 }
 
 .hero {
   display: flex;
   align-items: flex-start;
-  gap: 64px;
-  max-width: 1200px;
-  margin: 0 auto;
+  gap: 32px;
+  max-width: none;
+  margin: 0;
+  padding-left: 224px;
+  padding-right: 224px;
 }
 
 .hero-photo {
   flex: 0 0 auto;
-  width: 380px;
-  height: 380px;
+  width: 432px;
+  height: 432px;
 }
 
 .hero-photo img {
@@ -246,31 +256,37 @@ img {
 }
 
 .hero-title {
-  font-family: var(--font-title);
-  font-size: 88px;
-  font-weight: 800;
-  line-height: 1;
+  font-family: var(--font-home);
+  font-size: 90px;              /* au lieu de 88 px */
+  line-height: 1;               /* interligne plus serré pour Work Sans */
+  font-weight: 600;             /* Work Sans SemiBold */
+  letter-spacing: -0.02em;      /* espacement demandé */
   color: var(--black);
-  margin-bottom: 28px;
+  margin-bottom: 22px;          /* marge basse cible : ~22 px */
 }
 
 .hero-subtitle {
-  font-size: 15px;
-  font-weight: 700;
+  font-family: var(--font-home);
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;             /* Work Sans SemiBold */
   color: var(--black);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .hero-text {
-  font-size: 13px;
+  font-family: var(--font-home-light); /* Avenir Light */
+  font-size: 14.4px;            /* 16 px × 432/480 ≈ 14,4 px */
+  line-height: 23px;            /* interligne cible */
+  font-weight: 300;             /* Light */
   color: var(--text-soft);
-  max-width: 320px;
+  max-width: 340px;             /* largeur cible : ~340 px */
   margin-bottom: 32px;
 }
 
 .hero-actions {
   display: flex;
-  gap: 12px;
+  gap: 16px;
 }
 
 /* --- Boutons ronds (CV / Projets / Contact) --- */
@@ -278,12 +294,15 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 110px;
-  height: 110px;
+  width: 126px;
+  height: 126px;
   border-radius: 50%;
   border: 1px solid var(--black);
-  font-size: 16px;
-  font-weight: 700;
+  font-family: var(--font-home);  /* Work Sans */
+  font-size: 20px;                /* au lieu de 16 px */
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--black);
   background-color: transparent;
   transition: background-color 0.2s ease,
@@ -294,7 +313,6 @@ img {
 .btn-red    { background-color: var(--red); }
 .btn-teal   { background-color: var(--teal); }
 
-/* Survol / focus : le fond devient blanc */
 .btn-circle:hover,
 .btn-circle:focus-visible {
   background-color: var(--white);
@@ -398,7 +416,6 @@ img {
   padding-left: 22%;
 }
 
-/* Chaque section = 2 colonnes (titre à gauche / contenu à droite) */
 .cv-section {
   display: grid;
   grid-template-columns: 35% 65%;
@@ -577,7 +594,6 @@ img {
   text-decoration: underline;
 }
 
-/* --- Colonne droite : formulaire --- */
 .contact-form-wrap {
   padding-right: 8%;
 }
@@ -644,7 +660,6 @@ img {
   width: 100%;
 }
 
-/* --- Bouton Envoyer --- */
 .btn-submit {
   width: 100%;
   height: 48px;
@@ -677,11 +692,17 @@ img {
 
 /* --- Accueil --- */
 @media (max-width: 900px) {
+  .home {
+    padding: 40px 0 60px;
+  }
+
   .hero {
     flex-direction: column;
     align-items: center;
     text-align: center;
     gap: 32px;
+    padding-left: var(--container-pad);
+    padding-right: var(--container-pad);
   }
 
   .hero-photo {
@@ -695,6 +716,7 @@ img {
 
   .hero-title {
     font-size: 64px;
+    line-height: 1.05;
   }
 
   .hero-text {
@@ -729,7 +751,7 @@ img {
   .btn-circle {
     width: 90px;
     height: 90px;
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .footer-grid {
