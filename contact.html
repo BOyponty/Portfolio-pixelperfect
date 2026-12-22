@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Nicole Rose</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER (identique) ============ -->
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">Nicole Rose</span>
+      <span class="brand-job">Rédactrice</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main class="page-contact">
+
+    <div class="contact-grid">
+
+      <!-- COLONNE GAUCHE : infos -->
+      <section class="contact-info" aria-labelledby="contact-title">
+        <h1 id="contact-title" class="contact-title">Contact</h1>
+        <p class="contact-subtitle">Nous avons hâte de vous lire</p>
+
+        <div class="contact-block">
+          <h2 class="contact-label">Téléphone</h2>
+          <p><a href="tel:+33123456789">01 23 45 67 89</a></p>
+        </div>
+
+        <div class="contact-block">
+          <h2 class="contact-label">E-mail</h2>
+          <p><a href="mailto:info@monsite.fr">info@monsite.fr</a></p>
+        </div>
+      </section>
+
+      <!-- COLONNE DROITE : formulaire -->
+      <section class="contact-form-wrap" aria-label="Formulaire de contact">
+        <form class="contact-form" action="#" method="post" novalidate>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" required>
+            </div>
+            <div class="form-field">
+              <label for="nom">Nom de famille *</label>
+              <input type="text" id="nom" name="nom" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-field">
+              <label for="objet">Objet</label>
+              <input type="text" id="objet" name="objet">
+            </div>
+          </div>
+
+          <div class="form-field form-field-full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Envoyer</button>
+
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ============ FOOTER (identique) ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-title">Téléphone</h3>
+        <p>01 23 45 67 89</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-title">E-mail</h3>
+        <p><a href="mailto:info@monsite.fr">info@monsite.fr</a></p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-title">Suivez-moi</h3>
+        <ul class="social">
+          <li><a href="#" aria-label="LinkedIn"><img src="assets/icons/linkedin.svg" alt=""></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt=""></a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-legal">
+        <ul>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de cookies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-copy">
+        <p>© 2035 par Nicole Rose.</p>
+        <p>Créé avec <a href="https://fr.wix.com" target="_blank" rel="noopener">Wix.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

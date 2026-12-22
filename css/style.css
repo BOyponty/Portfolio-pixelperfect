@@ -1,0 +1,807 @@
+/* ============================================================
+   0. POLICES (@font-face)
+   ============================================================ */
+
+/* --- Madefor Text : corps de texte --- */
+@font-face {
+  font-family: "Madefor";
+  src: url("../assets/fonts/WixMadeforTextVF_W_Wght-8022447a-83ea0d46fbd594420a315e27c37eea919af248077b529bbc4df7ad0eeb4e43f2.woff2")
+       format("woff2-variations");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Madefor";
+  src: url("../assets/fonts/WixMadeforText_W_Rg-5a5798be-16f3a37d3eba9fa296e8816cf081c9de5fea05aecc9a28ab9bed74bf0e346ac2.woff2")
+       format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Madefor";
+  src: url("../assets/fonts/WixMadeforText_W_Bd-9d07f9d7-b87231827a11d4b10c62d472f5e361df743f4eec8709e783d5d764da9940a236.woff2")
+       format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Madefor";
+  src: url("../assets/fonts/WixMadeforText_W_XBd-bcb42c9a-3f2b01e80d49d5954860ec1030c9828f3fe917c603218065f297851e7a860897.woff2")
+       format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Madefor Display : titres --- */
+@font-face {
+  font-family: "Madefor Display";
+  src: url("../assets/fonts/WixMadeforDisplayVF_W_Wght-ab35e4df-36b8ceceb9cb75b1092fe21b39e4c453b45e685bbf057af825ca2d4f890a7576.woff2")
+       format("woff2-variations");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Madefor Display";
+  src: url("../assets/fonts/WixMadeforDisplay_W_Rg-ff9d13f7-6a582aeda4e2089a106486973d342515956a94ff129e7e02e4d6a7e00bbe525c.woff2")
+       format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Madefor Display";
+  src: url("../assets/fonts/WixMadeforDisplay_W_Bd-ef7750b0-3799d37dfdaa61c4f771ff7d60e1455012e0c58bea91adaec31561546152f7dc.woff2")
+       format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Madefor Display";
+  src: url("../assets/fonts/WixMadeforDisplay_W_XBd-2d185bee-531ff188e007cd709bd24c9b14c83a5545b0fe2da31a6818437a51b66b4f6f01.woff2")
+       format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ============================================================
+   1. VARIABLES GLOBALES
+   ============================================================ */
+:root {
+  /* Couleurs */
+  --bg-page:      #F9FAFA;
+  --text-main:    #20303C;
+  --text-soft:    #4A5560;
+  --black:        #000000;
+  --white:        #FFFFFF;
+
+  --yellow:       #F2B71E;
+  --red:          #FF3B26;
+  --teal:         #7AD3D8;
+
+  /* Typographie */
+  --font-main:  "Madefor", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-title: "Madefor Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Espacements */
+  --container-pad: 48px;
+  --gap-md: 24px;
+  --gap-lg: 48px;
+
+  /* Divers */
+  --radius-circle: 50%;
+  --border-thin: 1px solid rgba(0, 0, 0, 0.6);
+}
+
+/* ============================================================
+   2. RESET / BASE
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   3. HEADER
+   ============================================================ */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px var(--container-pad);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--yellow);
+  display: inline-block;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.brand-job {
+  font-size: 12px;
+  color: var(--text-soft);
+  margin-left: 2px;
+}
+
+.site-nav ul {
+  display: flex;
+  align-items: center;
+}
+
+.site-nav li + li::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 14px;
+  background-color: rgba(0, 0, 0, 0.4);
+  margin: 0 12px;
+  vertical-align: middle;
+}
+
+.site-nav a {
+  font-size: 13px;
+  color: var(--text-main);
+  transition: opacity 0.15s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  opacity: 0.6;
+  text-decoration: underline;
+}
+
+/* Page active (aria-current="page") */
+.site-nav a[aria-current="page"] {
+  font-weight: 700;
+}
+
+/* ============================================================
+   4. HERO (page accueil)
+   ============================================================ */
+.home {
+  padding: 60px var(--container-pad);
+}
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-photo {
+  flex: 0 0 auto;
+  width: 380px;
+  height: 380px;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-circle);
+  filter: grayscale(100%);
+}
+
+.hero-content {
+  flex: 1 1 auto;
+  padding-top: 40px;
+}
+
+.hero-title {
+  font-family: var(--font-title);
+  font-size: 88px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--black);
+  margin-bottom: 28px;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 6px;
+}
+
+.hero-text {
+  font-size: 13px;
+  color: var(--text-soft);
+  max-width: 320px;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* --- Boutons ronds (CV / Projets / Contact) --- */
+.btn-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 1px solid var(--black);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+  background-color: transparent;
+  transition: background-color 0.2s ease,
+              transform 0.15s ease;
+}
+
+.btn-yellow { background-color: var(--yellow); }
+.btn-red    { background-color: var(--red); }
+.btn-teal   { background-color: var(--teal); }
+
+/* Survol / focus : le fond devient blanc */
+.btn-circle:hover,
+.btn-circle:focus-visible {
+  background-color: var(--white);
+  transform: scale(1.04);
+}
+
+.btn-circle:active {
+  transform: scale(0.98);
+}
+
+/* ============================================================
+   5. FOOTER
+   ============================================================ */
+.site-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 40px var(--container-pad) 60px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--gap-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 6px;
+}
+
+.footer-col p,
+.footer-col a {
+  font-size: 11px;
+  color: var(--text-soft);
+}
+
+.footer-col a {
+  transition: color 0.15s ease;
+}
+
+.footer-col a:hover,
+.footer-col a:focus-visible {
+  color: var(--black);
+  text-decoration: underline;
+}
+
+.footer-legal ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--black);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.social a:hover,
+.social a:focus-visible {
+  opacity: 0.6;
+  transform: scale(1.1);
+}
+
+.social svg,
+.social img {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.footer-copy {
+  text-align: right;
+}
+
+/* ============================================================
+   6. PAGE CV (cv.html)
+   ============================================================ */
+.page-cv {
+  padding: 48px var(--container-pad) 80px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-family: var(--font-title);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 48px;
+  padding-left: 22%;
+}
+
+/* Chaque section = 2 colonnes (titre à gauche / contenu à droite) */
+.cv-section {
+  display: grid;
+  grid-template-columns: 35% 65%;
+  gap: var(--gap-lg);
+  padding: 40px 0 48px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.cv-section:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.cv-section-title {
+  font-family: var(--font-title);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--black);
+  padding-left: 22%;
+}
+
+.cv-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 420px;
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.cv-date {
+  font-size: 10px;
+  color: var(--text-soft);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.cv-entry-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.cv-entry-body p {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.cv-skills {
+  list-style: disc;
+  padding-left: 18px;
+  color: var(--text-soft);
+  font-size: 11px;
+  line-height: 1.55;
+  max-width: 420px;
+}
+
+.cv-skills li + li {
+  margin-top: 4px;
+}
+
+/* ============================================================
+   7. PAGE PROJETS (projets.html)
+   ============================================================ */
+.page-projets {
+  padding: 48px var(--container-pad) 80px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.page-projets .page-title {
+  margin-bottom: 96px;
+}
+
+.projets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+}
+
+.projet {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.projet-text {
+  max-width: 420px;
+}
+
+.projet-title {
+  font-family: var(--font-title);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 16px;
+}
+
+.projet-text p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+
+.projet-image img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================================
+   8. PAGE CONTACT (contact.html)
+   ============================================================ */
+.page-contact {
+  padding: 64px var(--container-pad) 100px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 64px;
+  align-items: start;
+}
+
+.contact-info {
+  padding-left: 18%;
+}
+
+.contact-title {
+  font-family: var(--font-title);
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.contact-subtitle {
+  font-size: 13px;
+  color: var(--text-soft);
+  margin-bottom: 40px;
+}
+
+.contact-block {
+  margin-bottom: 24px;
+}
+
+.contact-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 2px;
+}
+
+.contact-block p,
+.contact-block a {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.contact-block a:hover,
+.contact-block a:focus-visible {
+  text-decoration: underline;
+}
+
+/* --- Colonne droite : formulaire --- */
+.contact-form-wrap {
+  padding-right: 8%;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field label {
+  font-size: 13px;
+  color: var(--text-main);
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--text-main);
+  background-color: transparent;
+  border: 1px solid var(--black);
+  border-radius: 0;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.form-field input {
+  height: 40px;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  background-color: var(--white);
+  border-color: var(--black);
+}
+
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 2px;
+}
+
+.form-field-full {
+  width: 100%;
+}
+
+/* --- Bouton Envoyer --- */
+.btn-submit {
+  width: 100%;
+  height: 48px;
+  margin-top: 4px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+  background-color: var(--yellow);
+  border: 1px solid var(--black);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-submit:hover,
+.btn-submit:focus-visible {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+.btn-submit:active {
+  transform: translateY(0);
+  filter: brightness(0.9);
+}
+
+/* ============================================================
+   9. RESPONSIVE (toutes pages)
+   ============================================================ */
+
+/* --- Accueil --- */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .hero-photo {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-content {
+    padding-top: 0;
+  }
+
+  .hero-title {
+    font-size: 64px;
+  }
+
+  .hero-text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .footer-copy {
+    text-align: left;
+  }
+}
+
+@media (max-width: 560px) {
+  :root {
+    --container-pad: 24px;
+  }
+
+  .site-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn-circle {
+    width: 90px;
+    height: 90px;
+    font-size: 14px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- CV --- */
+@media (max-width: 900px) {
+  .page-title,
+  .cv-section-title {
+    padding-left: 0;
+  }
+
+  .cv-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .cv-entries {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .cv-entry {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+/* --- Projets --- */
+@media (max-width: 900px) {
+  .page-projets .page-title {
+    margin-bottom: 48px;
+  }
+
+  .projets-list {
+    gap: 64px;
+  }
+
+  .projet {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .projet-text {
+    max-width: 100%;
+  }
+}
+
+/* --- Contact --- */
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .contact-info,
+  .contact-form-wrap {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-title {
+    font-size: 30px;
+  }
+}
