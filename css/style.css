@@ -10,8 +10,7 @@
 /* --- Madefor Text : corps de texte --- */
 @font-face {
   font-family: "Madefor";
-  src: url("../assets/fonts/WixMadeforTextVF_W_Wght-8022447a-83ea0d46fbd594420a315e27c37eea919af248077b529bbc4df7ad0eeb4e43f2.woff2")
-       format("woff2-variations");
+  src: url("../assets/fonts/WixMadeforTextVF_W_Wght-8022447a-83ea0d46fbd594420a315e27c37eea919af248077b529bbc4df7ad0eeb4e43f2.woff2") format("woff2-variations");
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
@@ -19,8 +18,7 @@
 
 @font-face {
   font-family: "Madefor";
-  src: url("../assets/fonts/WixMadeforText_W_Rg-5a5798be-16f3a37d3eba9fa296e8816cf081c9de5fea05aecc9a28ab9bed74bf0e346ac2.woff2")
-       format("woff2");
+  src: url("../assets/fonts/WixMadeforText_W_Rg-5a5798be-16f3a37d3eba9fa296e8816cf081c9de5fea05aecc9a28ab9bed74bf0e346ac2.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -28,8 +26,7 @@
 
 @font-face {
   font-family: "Madefor";
-  src: url("../assets/fonts/WixMadeforText_W_Bd-9d07f9d7-b87231827a11d4b10c62d472f5e361df743f4eec8709e783d5d764da9940a236.woff2")
-       format("woff2");
+  src: url("../assets/fonts/WixMadeforText_W_Bd-9d07f9d7-b87231827a11d4b10c62d472f5e361df743f4eec8709e783d5d764da9940a236.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -37,8 +34,7 @@
 
 @font-face {
   font-family: "Madefor";
-  src: url("../assets/fonts/WixMadeforText_W_XBd-bcb42c9a-3f2b01e80d49d5954860ec1030c9828f3fe917c603218065f297851e7a860897.woff2")
-       format("woff2");
+  src: url("../assets/fonts/WixMadeforText_W_XBd-bcb42c9a-3f2b01e80d49d5954860ec1030c9828f3fe917c603218065f297851e7a860897.woff2") format("woff2");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -47,8 +43,7 @@
 /* --- Madefor Display : titres --- */
 @font-face {
   font-family: "Madefor Display";
-  src: url("../assets/fonts/WixMadeforDisplayVF_W_Wght-ab35e4df-36b8ceceb9cb75b1092fe21b39e4c453b45e685bbf057af825ca2d4f890a7576.woff2")
-       format("woff2-variations");
+  src: url("../assets/fonts/WixMadeforDisplayVF_W_Wght-ab35e4df-36b8ceceb9cb75b1092fe21b39e4c453b45e685bbf057af825ca2d4f890a7576.woff2") format("woff2-variations");
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
@@ -56,8 +51,7 @@
 
 @font-face {
   font-family: "Madefor Display";
-  src: url("../assets/fonts/WixMadeforDisplay_W_Rg-ff9d13f7-6a582aeda4e2089a106486973d342515956a94ff129e7e02e4d6a7e00bbe525c.woff2")
-       format("woff2");
+  src: url("../assets/fonts/WixMadeforDisplay_W_Rg-ff9d13f7-6a582aeda4e2089a106486973d342515956a94ff129e7e02e4d6a7e00bbe525c.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -65,8 +59,7 @@
 
 @font-face {
   font-family: "Madefor Display";
-  src: url("../assets/fonts/WixMadeforDisplay_W_Bd-ef7750b0-3799d37dfdaa61c4f771ff7d60e1455012e0c58bea91adaec31561546152f7dc.woff2")
-       format("woff2");
+  src: url("../assets/fonts/WixMadeforDisplay_W_Bd-ef7750b0-3799d37dfdaa61c4f771ff7d60e1455012e0c58bea91adaec31561546152f7dc.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -74,8 +67,7 @@
 
 @font-face {
   font-family: "Madefor Display";
-  src: url("../assets/fonts/WixMadeforDisplay_W_XBd-2d185bee-531ff188e007cd709bd24c9b14c83a5545b0fe2da31a6818437a51b66b4f6f01.woff2")
-       format("woff2");
+  src: url("../assets/fonts/WixMadeforDisplay_W_XBd-2d185bee-531ff188e007cd709bd24c9b14c83a5545b0fe2da31a6818437a51b66b4f6f01.woff2") format("woff2");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -85,31 +77,26 @@
    1. VARIABLES GLOBALES
    ============================================================ */
 :root {
-  /* Couleurs */
-  --bg-page:      #F9FAFA;
-  --text-main:    #20303C;
-  --text-soft:    #4A5560;
-  --black:        #000000;
-  --white:        #FFFFFF;
+  --bg-page: #F9FAFA;
+  --text-main: #20303C;
+  --text-soft: #4A5560;
+  --black: #000000;
+  --white: #FFFFFF;
 
-  --yellow:       #F2B71E;
-  --red:          #FF3B26;
-  --teal:         #7AD3D8;
+  --yellow: #F2B71E;
+  --red: #FF3B26;
+  --teal: #7AD3D8;
 
-  /* Typographie */
-  --font-main:  "Madefor", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-main: "Madefor", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-title: "Madefor Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
-  /* Polices spécifiques page accueil */
-  --font-home:       "Work Sans", Arial, sans-serif;       /* titres + boutons */
-  --font-home-light: "Avenir", "Avenir Next", Arial, sans-serif; /* paragraphe */
+  --font-home: "Work Sans", Arial, sans-serif;
+  --font-home-light: "Avenir", "Avenir Next", Arial, sans-serif;
 
-  /* Espacements */
   --container-pad: 48px;
   --gap-md: 24px;
   --gap-lg: 48px;
 
-  /* Divers */
   --radius-circle: 50%;
   --border-thin: 1px solid rgba(0, 0, 0, 0.6);
 }
@@ -193,7 +180,7 @@ img {
   align-items: center;
 }
 
-.site-nav li + li::before {
+.site-nav li+li::before {
   content: "";
   display: inline-block;
   width: 1px;
@@ -220,10 +207,10 @@ img {
 }
 
 /* ============================================================
-   4. HERO (page accueil) — Work Sans + Avenir Light
+   4. HERO (page accueil)
    ============================================================ */
 .home {
-  padding: 82px 0 60px;
+  padding: 56px 0 96px;
 }
 
 .hero {
@@ -257,31 +244,33 @@ img {
 
 .hero-title {
   font-family: var(--font-home);
-  font-size: 90px;              /* au lieu de 88 px */
-  line-height: 1;               /* interligne plus serré pour Work Sans */
-  font-weight: 600;             /* Work Sans SemiBold */
-  letter-spacing: -0.02em;      /* espacement demandé */
+  font-size: 100px;
+  line-height: normal;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--black);
-  margin-bottom: 22px;          /* marge basse cible : ~22 px */
+  margin-bottom: 22px;
 }
 
 .hero-subtitle {
   font-family: var(--font-home);
-  font-size: 20px;
-  line-height: 26px;
-  font-weight: 600;             /* Work Sans SemiBold */
+  font-size: 22px;
+  line-height: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
   color: var(--black);
   margin-bottom: 8px;
 }
 
 .hero-text {
-  font-family: var(--font-home-light); /* Avenir Light */
-  font-size: 14.4px;            /* 16 px × 432/480 ≈ 14,4 px */
-  line-height: 23px;            /* interligne cible */
-  font-weight: 300;             /* Light */
-  color: var(--text-soft);
-  max-width: 340px;             /* largeur cible : ~340 px */
+  font-family: var(--font-home-light);
+  font-size: 16px;
+  line-height: 25.6px;
+  font-weight: 400;
+  color: rgb(0, 0, 0);
+  max-width: 377px;
   margin-bottom: 32px;
+  -webkit-font-smoothing: antialiased;
 }
 
 .hero-actions {
@@ -289,27 +278,27 @@ img {
   gap: 16px;
 }
 
-/* --- Boutons ronds (CV / Projets / Contact) --- */
 .btn-circle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 126px;
-  height: 126px;
-  border-radius: 50%;
-  border: 1px solid var(--black);
-  font-family: var(--font-home);  /* Work Sans */
-  font-size: 20px;                /* au lieu de 16 px */
-  line-height: 1.2;
+  width: 140px;
+  height: 140px;
+  border-radius: 999px;
+  border: 1px solid rgb(89, 62, 3);
+  font-family: var(--font-home);
+  font-size: 22px;
+  line-height: 1.4;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--black);
   background-color: transparent;
-  transition: background-color 0.2s ease,
-              transform 0.15s ease;
+  transition: border-color 0.4s ease,
+    background-color 0.4s ease,
+    transform 0.15s ease;
 }
 
-.btn-yellow { background-color: var(--yellow); }
+.btn-yellow { background-color: #EEA302; }
 .btn-red    { background-color: var(--red); }
 .btn-teal   { background-color: var(--teal); }
 
@@ -324,11 +313,16 @@ img {
 }
 
 /* ============================================================
-   5. FOOTER
+   5. FOOTER — typographie alignée sur l'inspection Wix
    ============================================================ */
 .site-footer {
+  min-height: 221px;
+  background-color: var(--bg-page);
   border-top: 1px solid rgba(0, 0, 0, 0.1);
   padding: 40px var(--container-pad) 60px;
+  font-family: var(--font-main);
+  font-size: 10px;
+  -webkit-font-smoothing: antialiased;
 }
 
 .footer-grid {
@@ -337,19 +331,27 @@ img {
   gap: var(--gap-lg);
   max-width: 1200px;
   margin: 0 auto;
+  align-items: start;
 }
 
 .footer-title {
+  font-family: var(--font-main);
   font-size: 12px;
   font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0em;
   color: var(--black);
   margin-bottom: 6px;
 }
 
 .footer-col p,
 .footer-col a {
+  font-family: var(--font-home-light);
   font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
   color: var(--text-soft);
+  -webkit-font-smoothing: antialiased;
 }
 
 .footer-col a {
@@ -482,7 +484,7 @@ img {
   max-width: 420px;
 }
 
-.cv-skills li + li {
+.cv-skills li+li {
   margin-top: 4px;
 }
 
@@ -538,45 +540,56 @@ img {
 }
 
 /* ============================================================
-   8. PAGE CONTACT (contact.html)
+   8. PAGE CONTACT (contact.html) — typographie Wix + mesures 40 px/cm
    ============================================================ */
 .page-contact {
-  padding: 64px var(--container-pad) 100px;
-  max-width: 1440px;
-  margin: 0 auto;
+  padding: 40px 0 104px;
+  max-width: none;
+  margin: 0;
 }
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 40% 60%;
-  gap: 64px;
+  grid-template-columns: 1fr 320px;
+  column-gap: 0;
+  row-gap: 0;
   align-items: start;
+  padding-left: 168px;                /* bord gauche → « Contact » : 4,2 cm = 168 px */
+  padding-right: 200px;               /* bord droit → 1ᵉʳ champ : 5 cm = 200 px */
 }
 
+/* ---- Colonne gauche : bloc texte ---- */
 .contact-info {
-  padding-left: 18%;
+  grid-column: 1;
+  padding-left: 0;
+  padding-top: 0;
+  width: 100%;
+  max-width: 420px;
 }
 
 .contact-title {
   font-family: var(--font-title);
   font-size: 38px;
   font-weight: 700;
-  color: var(--black);
   line-height: 1.1;
-  margin-bottom: 12px;
+  color: var(--black);
+  margin-bottom: 8px;
 }
 
 .contact-subtitle {
+  font-family: var(--font-main);
   font-size: 13px;
+  font-weight: 400;
   color: var(--text-soft);
-  margin-bottom: 40px;
+  margin-bottom: 28px;
 }
 
 .contact-block {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .contact-label {
+  font-family: var(--font-main);
   font-size: 13px;
   font-weight: 700;
   color: var(--black);
@@ -585,7 +598,9 @@ img {
 
 .contact-block p,
 .contact-block a {
+  font-family: var(--font-main);
   font-size: 12px;
+  font-weight: 400;
   color: var(--text-soft);
 }
 
@@ -594,19 +609,24 @@ img {
   text-decoration: underline;
 }
 
+/* ---- Colonne droite : formulaire ---- */
 .contact-form-wrap {
-  padding-right: 8%;
+  grid-column: 2;
+  padding-right: 0;
+  justify-self: end;
 }
 
 .contact-form {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  width: 320px;
+  max-width: 320px;
 }
 
 .form-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 148px 148px;
   gap: 24px;
 }
 
@@ -617,16 +637,19 @@ img {
 }
 
 .form-field label {
-  font-size: 13px;
+  font-family: var(--font-main);
+  font-size: 12px;
+  font-weight: 400;
   color: var(--text-main);
 }
 
 .form-field input,
 .form-field textarea {
   width: 100%;
-  padding: 10px 12px;
-  font-family: inherit;
+  padding: 6px 8px;
+  font-family: var(--font-main);
   font-size: 13px;
+  font-weight: 400;
   color: var(--text-main);
   background-color: transparent;
   border: 1px solid var(--black);
@@ -636,12 +659,14 @@ img {
 }
 
 .form-field input {
-  height: 40px;
+  height: 32px;
 }
 
 .form-field textarea {
   resize: vertical;
-  min-height: 120px;
+  min-height: 64px;
+  width: 316px;
+  max-width: 316px;
 }
 
 .form-field input:focus,
@@ -657,14 +682,18 @@ img {
 }
 
 .form-field-full {
-  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 24px;
 }
 
+/* --- Bouton Envoyer --- */
 .btn-submit {
-  width: 100%;
-  height: 48px;
-  margin-top: 4px;
-  font-family: inherit;
+  width: 320px;
+  height: 36px;
+  margin-top: 0;
+  font-family: var(--font-main);
   font-size: 16px;
   font-weight: 700;
   color: var(--black);
@@ -693,16 +722,17 @@ img {
 /* --- Accueil --- */
 @media (max-width: 900px) {
   .home {
-    padding: 40px 0 60px;
+    padding: 56px 0 60px;
   }
 
   .hero {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 32px;
-    padding-left: var(--container-pad);
-    padding-right: var(--container-pad);
+    display: flex;
+    align-items: flex-start;
+    gap: 48px;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-left: clamp(24px, 6vw, 96px);
+    padding-right: clamp(24px, 6vw, 96px);
   }
 
   .hero-photo {
@@ -711,7 +741,8 @@ img {
   }
 
   .hero-content {
-    padding-top: 0;
+    flex: 1 1 auto;
+    padding-top: 16px;
   }
 
   .hero-title {
@@ -804,16 +835,51 @@ img {
 }
 
 /* --- Contact --- */
+@media (max-width: 1100px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+    padding-left: var(--container-pad);
+    padding-right: var(--container-pad);
+  }
+
+  .contact-form-wrap {
+    justify-self: start;
+  }
+}
+
 @media (max-width: 900px) {
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 48px;
+    padding-left: var(--container-pad);
+    padding-right: var(--container-pad);
   }
 
-  .contact-info,
+  .contact-info {
+    max-width: 100%;
+  }
+
   .contact-form-wrap {
-    padding-left: 0;
-    padding-right: 0;
+    justify-self: start;
+  }
+
+  .contact-form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .form-field textarea {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .btn-submit {
+    width: 100%;
   }
 }
 
@@ -824,6 +890,10 @@ img {
   }
 
   .contact-title {
-    font-size: 30px;
+    font-size: 28px;
+  }
+
+  .form-field input {
+    height: 36px;
   }
 }
