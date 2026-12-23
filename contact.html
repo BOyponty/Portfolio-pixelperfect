@@ -8,7 +8,7 @@
 </head>
 <body>
 
-  <!-- ============ HEADER (identique) ============ -->
+  <!-- ============ HEADER ============ -->
   <header class="site-header">
     <a href="index.html" class="brand">
       <span class="brand-dot" aria-hidden="true"></span>
@@ -47,23 +47,26 @@
 
       <!-- COLONNE DROITE : formulaire -->
       <section class="contact-form-wrap" aria-label="Formulaire de contact">
-        <form class="contact-form" action="#" method="post" novalidate>
+        <form class="contact-form" action="#" method="post">
 
           <div class="form-row">
             <div class="form-field">
               <label for="prenom">Prénom *</label>
-              <input type="text" id="prenom" name="prenom" required>
+              <input type="text" id="prenom" name="prenom" placeholder=" " required>
+              <span class="error-message">Saisissez un prénom.</span>
             </div>
             <div class="form-field">
               <label for="nom">Nom de famille *</label>
-              <input type="text" id="nom" name="nom" required>
+              <input type="text" id="nom" name="nom" placeholder=" " required>
+              <span class="error-message">Saisissez un nom de famille.</span>
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-field">
               <label for="email">E-mail *</label>
-              <input type="email" id="email" name="email" required>
+              <input type="email" id="email" name="email" placeholder=" " required>
+              <span class="error-message">Saisissez une adresse e-mail, comme exemple@monsite.com.</span>
             </div>
             <div class="form-field">
               <label for="objet">Objet</label>
@@ -85,7 +88,7 @@
 
   </main>
 
-  <!-- ============ FOOTER (identique) ============ -->
+  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-col">
